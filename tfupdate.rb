@@ -5,20 +5,20 @@
 class Tfupdate < Formula
   desc "Update version constraints in your Terraform / OpenTofu configurations"
   homepage "https://github.com/minamijoyo/tfupdate"
-  version "0.10.2"
+  version "0.10.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.2/tfupdate_0.10.2_darwin_amd64.tar.gz"
-      sha256 "47ec26be091d95210371d7954d37ae98bfd0398b9e6961b57e9ac7785706fe3c"
+      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_darwin_amd64.tar.gz"
+      sha256 "17be2147d5ebd1f0ea6aea97b28018a494deab7f436820131331c68850cd41c8"
 
       define_method(:install) do
         bin.install "tfupdate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.2/tfupdate_0.10.2_darwin_arm64.tar.gz"
-      sha256 "a1403215422af47afdc47e94432bb53245888d772965621185ec3f762e9d2d00"
+      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_darwin_arm64.tar.gz"
+      sha256 "3fa0da51fd1e0da6df8834e923094682239f1ee4aa382b6ac2717078c7f8db28"
 
       define_method(:install) do
         bin.install "tfupdate"
@@ -28,15 +28,15 @@ class Tfupdate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.2/tfupdate_0.10.2_linux_amd64.tar.gz"
-      sha256 "559bc7c6c15496682a3207cbdc4e6327de252f5f1a4348f5098027d6bcc4ebe2"
+      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_linux_amd64.tar.gz"
+      sha256 "0165a5e9326f3c426766bfa6fba0f6630127b1fffa5e1a6a557b6457884f7396"
       define_method(:install) do
         bin.install "tfupdate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.2/tfupdate_0.10.2_linux_arm64.tar.gz"
-      sha256 "3ca3382ce16b37a248e95b38cf7d889a49412a19df3a6f3a7ad3db727de8eb12"
+      url "https://github.com/minamijoyo/tfupdate/releases/download/v0.10.3/tfupdate_0.10.3_linux_arm64.tar.gz"
+      sha256 "fc61718091b5bb9bbcdcaefae6b5633514755d68eb628bb874287f9c73c1b572"
       define_method(:install) do
         bin.install "tfupdate"
       end
